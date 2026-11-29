@@ -1,6 +1,9 @@
 @font-face {
-  font-family: "madiosa";
-  src: url("./madiosa/Madiosa.ttf") format("truetype");
+  font-family: "Madiosa";
+  src: url("./Madiosa.otf") format("opentype");
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
 }
 
 h1,h2 {
