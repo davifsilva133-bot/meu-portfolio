@@ -1,0 +1,98 @@
+@font-face {
+  font-family: "madiosa";
+  src: url("./madiosa/Madiosa.ttf") format("truetype");
+}
+
+h1,h2 {
+  font-family: "madiosa", sans-serif;
+  font-size: 35px;
+  display: flex;
+  justify-content: center;
+}
+.cabeçalho{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 20px;
+}
+.cabecalho nav {
+  display: flex;
+  gap: 10px;
+  color:white;
+}
+
+#inicio{
+  text-align: center;
+  
+}
+.projetos{
+  font-family: "madiosa", sans-serif;
+  font-size: 35px;
+  padding: 20px;
+  color: black;
+  align-items: center;
+  display: flex;
+  justify-content: center;
+}
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #0b1020, #172554);
+  color: #e6edf7;
+  background-image: url("fundo2.png");
+}
+
+a {
+  color: white;
+}
+header,
+section {
+  background: rgba(255, 255, 255, 0.25);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  border-radius: 16px;
+  padding: 24px;
+  margin: 20px;
+}
+.projetosl{
+ 
+
+}
+
+.name {
+  color: white;
+} 
+.a1,.a2,.a3{
+  color: white;
+}
+.circulo-fosco {
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.25);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.5);
+}
+.botao-fosco {
+  display: inline-block;
+  padding: 14px 24px;
+  border-radius: 50px;
+  background: rgba(255, 255, 255, 0.25);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.5);
+  color: #222;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.botao-fosco:hover {
+  background: rgba(255, 255, 255, 0.4);
+}p{
+  fonte-size: 15px;
+}
+.Davi{
+  color: black;
+}
