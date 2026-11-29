@@ -23,7 +23,9 @@ h1,h2 {
   gap: 10px;
   color:white;
 }
-
+.port{
+  color: white;
+}
 #inicio{
   text-align: center;
   
